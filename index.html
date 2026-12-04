@@ -16,8 +16,8 @@ body{margin:0;background:#050505;-webkit-text-size-adjust:100%}
 a{color:#E6C776;text-decoration:none}a:hover{color:#F6E7B8}
 .sl{position:relative;height:100vh;height:100dvh;box-sizing:border-box;padding:63px 0 84px;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;display:flex;align-items:center;justify-content:center}
 .in{position:relative;flex:0 0 auto;width:100%;box-sizing:border-box;padding:14px 24px;display:flex;flex-direction:column;gap:20px;transform-origin:center}
-.hero{container-type:size}.hero img{object-fit:cover}.hero p{font-size:clamp(13px,6cqh,21px)}
-@container (min-aspect-ratio:1/1){.hero img{object-fit:contain}}
+.hero{container-type:size}.hero::before{content:"";position:absolute;inset:-30px;background:url(images/PJCT8298.jpeg) center/cover;filter:blur(34px) saturate(.6)}.hero img{position:relative;object-fit:cover}.hero p{font-size:clamp(13px,6cqh,21px)}
+@container (min-aspect-ratio:1/1){.hero img{width:100cqh!important;object-fit:contain;margin:0 auto;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}}
 .hd{align-self:center;margin:0;border:2px solid currentColor;padding:8px 30px;font-family:'Shippori Mincho B1',serif;font-weight:500;font-size:24px;letter-spacing:.12em;line-height:1.5}
 .mq{position:absolute;left:0;white-space:nowrap;font:700 92px/1 'Cormorant Garamond',serif;letter-spacing:.06em;opacity:.07;rotate:-6deg;animation:mq 46s linear infinite;pointer-events:none}
 @keyframes mq{to{translate:-50% 0}}
